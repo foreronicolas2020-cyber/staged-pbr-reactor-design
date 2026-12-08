@@ -22,11 +22,11 @@ How much conversion can be obtained by cooling the process stream between adiaba
 - Four-stage conversion decreases to approximately **73.11%** when the intercooler outlet temperature increases from 300 K to 350 K, under the modeled assumptions.
 - Numerical checks verify energy conservation, stoichiometry, stage continuity and the equilibrium constraint.
 
-The notebook generates the equilibrium and adiabatic operating diagram when executed.
+![Equilibrium and adiabatic operating lines](staged_operating_diagram.svg)
 
 ## Sensitivity analysis
 
-The notebook generates the conversion and cooling-duty sensitivity plots when executed.
+![Sensitivity to stage count and cooling temperature](sensitivity_analysis.svg)
 
 ## Methods
 
@@ -53,7 +53,7 @@ jupyter notebook staged_pbr_design.ipynb
 | `staged_pbr_design.ipynb` | Documented computational notebook |
 | `baseline_results.csv` | Simulated baseline results |
 | `sensitivity.csv` | Simulated design scenarios |
-| `figures/` | Generated locally when the notebook is run |
+| `*.svg` | Static engineering figures; the notebook generates PNGs when run |
 | `requirements.txt` | Python dependencies |
 
 ## Scope and limitations
